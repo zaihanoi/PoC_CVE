@@ -1,5 +1,5 @@
 # CVE-2026-24061_PoC
-You could read about the root cause of CVE-2026-24061 and how my self-script file `cve_2026_24061.sh` works [here]().
+You could read about the root cause of CVE-2026-24061 and how my self-script file `cve_2026_24061.sh` works [here](https://zaihanoi.github.io/blog/CVE_2026_24061/cve_2026_24061.html).
 ## Exploiting tutorial:
 - Step 1: Download `cve_2026_24061.sh`.
 - Step 2: Permission for `cve_2026_24061.sh`:
